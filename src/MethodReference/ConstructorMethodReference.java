@@ -1,7 +1,5 @@
 package MethodReference;
 
-import org.w3c.dom.ls.LSOutput;
-
 interface Creator<T> { //using generic
     T create(String obj); // returns T type, which we will specify at the time or returning
 }

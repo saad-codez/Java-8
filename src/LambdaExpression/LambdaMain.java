@@ -58,6 +58,5 @@ public class LambdaMain {
         Animal dog = () -> System.out.println("BHOW BHOW");
         dog.makeSound();
 
-
     }
 }

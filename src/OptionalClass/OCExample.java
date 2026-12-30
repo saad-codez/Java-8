@@ -39,7 +39,7 @@ class Library {
         for (Book book : books) {
             if (book.getId() == id) {
                 return Optional.of(book); // creates an Optional object book
-            }
+               }
         }
         return Optional.empty();
     }

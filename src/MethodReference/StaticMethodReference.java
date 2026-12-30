@@ -6,7 +6,7 @@ package MethodReference;
 
 @FunctionalInterface
 interface Calculator{
-    public int calculate(int a, int b); // must be overridden
+    public  int calculate(int a, int b); // must be overridden
 }
 
 class Maths {
